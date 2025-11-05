@@ -6,7 +6,7 @@
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents
 - [Project Overview](#project-overview)
 - [Project Structure](#project-structure)
 - [Features](#features)
@@ -17,17 +17,17 @@
 ---
 ## Project Structure
 
-| File Name       | Description                                                            |
-|-----------------|------------------------------------------------------------------------|
-| hello.py        | A friendly greeting script to kick things off                          |
-| calculator.py   | A basic calculator with input validation and multiple operations       |
-| guess_game.py   | A number guessing game with difficulty levels, lives, and replay logic |
-| README.md       | This file which includes project overview and documentation            |
+| File Name             | Description                                                            |
+|-----------------------|------------------------------------------------------------------------|
+| hello.py              | A friendly greeting script to kick things off                          |
+| simple_calculator.py  | A basic calculator with input validation and multiple operations       |
+| guess_number_game.py  | A number guessing game with difficulty levels, lives, and replay logic |
+| README.md             | This file which includes project overview and documentation            |
 
 ---
 
 ## Features
-calculator.py
+simple_calculator.py
 
 A command-line calculator that supports:
 
@@ -55,7 +55,7 @@ Result: 7.0
 
 ---
 
-🎯 guess_game.py
+🎯 guess_number_game.py
 
 A fun number guessing game with:
 
@@ -104,7 +104,7 @@ To run any of the scripts:
 
 2. Run a script:
    `bash
-   python calculator.py
+   python simple_calculator.py
    `
 
 ## About the Author
