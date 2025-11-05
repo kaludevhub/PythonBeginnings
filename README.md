@@ -15,7 +15,7 @@
 - [License](#license)
 
 ---
-## 📁 Project Structure
+## Project Structure
 
 | File Name       | Description                                                            |
 |-----------------|------------------------------------------------------------------------|
@@ -26,7 +26,7 @@
 
 ---
 
-## 🧮 Features
+## Features
 calculator.py
 
 A command-line calculator that supports:
@@ -92,7 +92,7 @@ A simple script that prints a welcome message to the user. Great for testing you
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 To run any of the scripts:
 
@@ -107,12 +107,12 @@ To run any of the scripts:
    python calculator.py
    `
 
-## 📌 About the Author
+## About the Author
 
 Hi, Onyedikachi Kalu here, an engineer with a passion for electronics, embedded systems, software development, and artificial intelligence.
 
 Follow my journey on [GitHub](https://github.com/kaludevhub) as I code, engineer, and innovate, one project at a time.
 
-## 📜 License
+## License
 
 This project is open-source and available under the MIT License.
